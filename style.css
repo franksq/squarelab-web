@@ -245,7 +245,7 @@ nav .nav-contact span { margin-left: 4px; }
   padding: 35px clamp(20px, 5vw, 76px) 22px; background: var(--ink); color: var(--paper);
 }
 .footer-brand { width: fit-content; display: inline-flex; align-items: center; text-decoration: none; }
-.footer-logo { display: block; width: 180px; height: auto; object-fit: contain; }
+.footer-logo { display: block; width: 180px; height: auto; object-fit: contain; filter: brightness(0) invert(1); }
 .footer-socials { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
 .footer-socials a { color: #d0d1c9; text-decoration: none; font-size: 11px; }
 .footer-socials a:hover { color: var(--acid); }
