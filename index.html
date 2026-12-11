@@ -3,214 +3,192 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Squarelab Guitar Service</title>
-  <!-- Favicon de la pestaña -->
+  <meta name="description" content="Squarelab Guitar Service. Mantenimiento, calibración, electrónica y restauración de guitarras y bajos en Guadalajara, México.">
+  <meta name="theme-color" content="#11100d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Squarelab Guitar Service">
+  <meta property="og:description" content="Mantenimiento, ajuste y cuidado de guitarras en Guadalajara.">
+  <title>Squarelab Guitar Service | Guadalajara</title>
   <link rel="icon" type="image/png" href="android-chrome-512x512.png">
-  
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <header>
-  <a href="#" class="logo-link">
-    <img src="Logo.png" alt="Squarelab Guitar Service" class="logo-img">
-  </a>
-  <nav>
-    <a href="#servicios">Servicios</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Squarelab, inicio">
+      <img src="Logo.png" alt="Squarelab Guitar Service" class="brand-logo">
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a class="active" href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#taller">El taller</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/525659231079?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20un%20servicio%20para%20mi%20instrumento%20en%20Squarelab." target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 3.6A11.7 11.7 0 0 0 2 17.7L.5 23.2l5.7-1.5a11.7 11.7 0 0 0 5.6 1.4h.1A11.7 11.7 0 0 0 20.4 3.6ZM12 21a9.7 9.7 0 0 1-5-1.4l-.4-.2-3.4.9.9-3.3-.2-.4A9.7 9.7 0 1 1 12 21Zm5.3-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.6-.9-2.1-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.4s1.1 2.8 1.3 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.3.2-.6.2-1.1.2-1.3-.1-.2-.3-.3-.6-.5Z"/></svg>
+      <span>Agenda tu servicio</span>
+    </a>
   </header>
 
-  <section class="hero">
- <div class="hero-content">
-    
-    <!-- Badge / Banner de Promoción -->
-    <div class="promo-badge">
-      <span class="badge-tag">PROMOCIÓN</span>
-      <span class="badge-text">10% de descuento en tu primera calibración completa</span>
-    </div>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/gallery/gallery-pickups.webp" alt="Detalle de una guitarra eléctrica sobre un banco de trabajo" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="hero-kicker"><span></span> TALLER DE GUITARRAS · GUADALAJARA, MX</p>
+        <h1 id="hero-title">MANTENIMIENTO<br>Y CUIDADO<br>DE GUITARRAS</h1>
+        <p class="hero-copy">Ajuste, calibración, electrónica y restauración para que tu instrumento suene y se sienta mejor.</p>
+        <a class="button button-outline" href="#servicios">Ver servicios <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-caption">
+        <span>GUITAR SERVICE</span>
+        <span>AJUSTE · REPARACIÓN · CUIDADO</span>
+      </div>
+    </section>
 
-    <h1>Guitar Tech & Servicio Técnico Especializado</h1>
-    <p>Ajustes de precisión, calibración profesional, electrónica personalizada y restauración para guitarras y bajos.</p>
-    
-    <a href="https://wa.me/525659231079?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20cita%20para%20un%20servicio%20en%20Squarelab" 
-   target="_blank" 
-   rel="noopener noreferrer" 
-   class="btn-primary">
-   Agendar Cita <br> <div class="status-live">
-  <span class="status-dot"></span>
-  <span>Taller activo — Citas disponibles esta semana</span>
-</div>
-</a>
-  </div>
-  </section>
-
-  <section class="services" id="servicios">
-    <div class="card">
-      <h3>Calibración y Octavación</h3>
-      <p>Ajuste de alma, altura de cuerdas, entonación, radio de pastillas y limpieza profunda de diapasones.</p>
-    </div>
-    <div class="card">
-      <h3>Circuito y Electrónica</h3>
-      <p>Cableado custom, reemplazo de pickups, potenciómetros, switches, apantallado de cobre y diagnóstico de ruidos.</p>
-    </div>
-    <div class="card">
-      <h3>Nivelado y Trastes</h3>
-      <p>Rectificado de trastes, coronado, pulido y fabricación/ajuste de cejuelas a medida.</p>
-    </div>
-    <div class="card">
-      <h3>Mantenimiento y Herraje</h3>
-      <p>Restauración de hardware, ajuste de puentes fijos o flotantes, reemplazo de clavijeros y acabados.</p>
-    </div>
-  </section>
-
-<!-- SECCIÓN DE MARCAS EN CARRUSEL -->
-<div class="brands-section">
-  <p class="brands-title">Componentes y Refacciones de Alto Nivel</p>
-
-  <div class="brands-carousel">
-    <div class="brands-track">
-      
-      <!-- Primer grupo de logos -->
-      <div class="brand-item"><img src="CTS.svg" alt="CTS Pots"></div>
-      <div class="brand-item"><img src="Switchcraft.svg" alt="Switchcraft"></div>
-      <div class="brand-item"><img src="Gotoh.svg" alt="Gotoh"></div>
-      <div class="brand-item"><img src="Bourns.svg" alt="Bourns"></div>
-      <div class="brand-item"><img src="Seymour_Duncan.svg" alt="Seymour Duncan"></div>
-      <div class="brand-item"><img src="Ernie_Ball.svg" alt="Ernie Ball"></div>
-      <div class="brand-item"><img src="Music_Nomad.svg" alt="Music Nomad"></div>
-      <div class="brand-item"><img src="D'Addario.svg" alt="D'Addario"></div>
-      <div class="brand-item"><img src="Dunlop.svg" alt="Dunlop"></div>
-      <div class="brand-item"><img src="DiMarzio.svg" alt="DiMarzio"></div>
-
-      <!-- Segundo grupo duplicado (para crear el efecto de bucle infinito) -->
-      <div class="brand-item"><img src="CTS.svg" alt="CTS Pots"></div>
-      <div class="brand-item"><img src="Switchcraft.svg" alt="Switchcraft"></div>
-      <div class="brand-item"><img src="Gotoh.svg" alt="Gotoh"></div>
-      <div class="brand-item"><img src="Bourns.svg" alt="Bourns"></div>
-      <div class="brand-item"><img src="Seymour_Duncan.svg" alt="Seymour Duncan"></div>
-      <div class="brand-item"><img src="Ernie_Ball.svg" alt="Ernie Ball"></div>
-      <div class="brand-item"><img src="Music_Nomad.svg" alt="Music Nomad"></div>
-      <div class="brand-item"><img src="D'Addario.svg" alt="D'Addario"></div>
-      <div class="brand-item"><img src="Dunlop.svg" alt="Dunlop"></div>
-      <div class="brand-item"><img src="DiMarzio.svg" alt="DiMarzio"></div>
-    </div>
-  </div>
-</div>
-
-  <!-- SECCIÓN REDES SOCIALES -->
-<section class="social-section" id="redes">
-  <div class="social-container">
-    
-    <!-- Tarjeta Izquierda: Enlaces a Redes -->
-    <div class="social-card-light">
-      <span class="social-tag">SQUARELAB EN LAS REDES</span>
-      <h2>Mira lo que pasa en el taller.</h2>
-      <p>Sigue reparaciones, procesos, instrumentos y contenido directamente desde el taller en sus plataformas oficiales.</p>
-      
-      <div class="social-grid">
-        <a href="https://www.instagram.com/squarelabguitar/" target="_blank" rel="noopener noreferrer" class="social-link-btn">
-          <div class="social-btn-info">
-            <svg class="icon-ig" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            <span>Instagram</span>
-          </div>
-          <span class="btn-arrow">↗</span>
+    <section class="services-band" id="servicios" aria-label="Servicios del taller">
+      <div class="services-grid">
+        <a class="service-tile" href="https://wa.me/525659231079?text=Hola%2C%20me%20interesa%20un%20ajuste%20y%20calibraci%C3%B3n%20para%20mi%20guitarra." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 12h32M8 24h32M8 36h32M17 7v10M31 19v10M22 31v10" /></svg>
+          <span><strong>AJUSTE Y<br>CALIBRACIÓN</strong><small>Setup / octavación</small></span>
         </a>
-
-        <a href="https://www.tiktok.com/@squarelab.gs" target="_blank" rel="noopener noreferrer" class="social-link-btn">
-          <div class="social-btn-info">
-            <svg class="icon-tt" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 1 1-5.2-1.74 2.89 2.89 0 0 1 2.31-2.22V8.05a6.34 6.34 0 0 0-5.46 6.27 6.34 6.34 0 1 0 10.86-4.51v-4a8.16 8.16 0 0 0 4.71 1.48v-3.6a4.83 4.83 0 0 1-.99 0z"/></svg>
-            <span>TikTok</span>
-          </div>
-          <span class="btn-arrow">↗</span>
+        <a class="service-tile" href="https://wa.me/525659231079?text=Hola%2C%20quiero%20consultar%20por%20un%20trabajo%20de%20electr%C3%B3nica%20o%20modificaci%C3%B3n." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="10" width="28" height="28" rx="5"/><path d="M17 17h14v14H17zM4 17h6M4 24h6M4 31h6M38 17h6M38 24h6M38 31h6M17 4v6M24 4v6M31 4v6M17 38v6M24 38v6M31 38v6"/></svg>
+          <span><strong>ELECTRÓNICA<br>Y MODS</strong><small>Diagnóstico / cableado</small></span>
         </a>
-
-        <a href="https://www.youtube.com/@SquareSoundDevices" target="_blank" rel="noopener noreferrer" class="social-link-btn">
-          <div class="social-btn-info">
-            <svg class="icon-yt" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-            <span>YouTube</span>
-          </div>
-          <span class="btn-arrow">↗</span>
+        <a class="service-tile" href="https://wa.me/525659231079?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20un%20trabajo%20de%20trastes%2C%20acabado%20o%20restauraci%C3%B3n." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m7 34 20-20 7 7-20 20H7zM26 15l5-5 7 7-5 5M11 30l7 7M34 29l7 7M37 26l5-5" /></svg>
+          <span><strong>ACABADO Y<br>RESTAURACIÓN</strong><small>Trastes / reparación</small></span>
         </a>
-
-        <a href="https://www.facebook.com/profile.php?id=61578491229554" target="_blank" rel="noopener noreferrer" class="social-link-btn">
-          <div class="social-btn-info">
-            <svg class="icon-fb" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-            <span>Facebook</span>
-          </div>
-          <span class="btn-arrow">↗</span>
+        <a class="service-tile" href="https://wa.me/525659231079?text=Hola%2C%20quiero%20consultar%20por%20mantenimiento%20o%20hardware%20para%20mi%20instrumento." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m29 8 4-4 11 11-4 4M27 10l11 11M7 41l15-15M10 13l7-7 8 8-7 7zM22 23l5 5M29 30l-7 7M34 35l7 7" /></svg>
+          <span><strong>SERVICIO<br>GENERAL</strong><small>Hardware / mantenimiento</small></span>
         </a>
       </div>
-    </div>
+    </section>
 
-    <!-- Tarjeta Derecha: Previsualización de Instagram -->
-    <div class="social-card-dark">
-      <div class="ig-header-top">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073z"/></svg>
-        <div class="ig-header-meta">
-          <span class="ig-sub">INSTAGRAM OFICIAL</span>
-          <span class="ig-handle">@squarelabguitarservice</span>
+    <section class="brands-section" aria-labelledby="brands-title">
+      <div class="brands-heading">
+        <div>
+          <p class="section-kicker">COMPONENTES Y REFACCIONES</p>
+          <h2 id="brands-title">MARCAS QUE CONOCEMOS.</h2>
         </div>
+        <p>Componentes y herramientas seleccionados para cada instrumento y cada tipo de trabajo.</p>
       </div>
-
-      <div class="ig-inner-card">
-        <div class="ig-profile-info">
-          <img src="Logo.png" alt="Squarelab Logo" class="ig-avatar">
-          <div>
-            <h4 class="ig-name">squarelabguitarservice</h4>
-            <p class="ig-subtitle">Squarelab Guitar Service · Luthier · Guadalajara</p>
+      <div class="brands-viewport" aria-label="Marcas de componentes">
+        <div class="brands-track">
+          <div class="brand-group">
+            <div class="brand-item"><img src="CTS.svg" alt="CTS"></div>
+            <div class="brand-item"><img src="Switchcraft.svg" alt="Switchcraft"></div>
+            <div class="brand-item"><img src="Gotoh.svg" alt="Gotoh"></div>
+            <div class="brand-item"><img src="Bourns.svg" alt="Bourns"></div>
+            <div class="brand-item"><img src="Seymour_Duncan.svg" alt="Seymour Duncan"></div>
+            <div class="brand-item"><img src="Ernie_Ball.svg" alt="Ernie Ball"></div>
+            <div class="brand-item"><img src="Music_Nomad.svg" alt="Music Nomad"></div>
+            <div class="brand-item"><img src="D'Addario.svg" alt="D'Addario"></div>
+            <div class="brand-item"><img src="Dunlop.svg" alt="Dunlop"></div>
+            <div class="brand-item"><img src="DiMarzio.svg" alt="DiMarzio"></div>
+          </div>
+          <div class="brand-group" aria-hidden="true">
+            <div class="brand-item"><img src="CTS.svg" alt=""></div>
+            <div class="brand-item"><img src="Switchcraft.svg" alt=""></div>
+            <div class="brand-item"><img src="Gotoh.svg" alt=""></div>
+            <div class="brand-item"><img src="Bourns.svg" alt=""></div>
+            <div class="brand-item"><img src="Seymour_Duncan.svg" alt=""></div>
+            <div class="brand-item"><img src="Ernie_Ball.svg" alt=""></div>
+            <div class="brand-item"><img src="Music_Nomad.svg" alt=""></div>
+            <div class="brand-item"><img src="D'Addario.svg" alt=""></div>
+            <div class="brand-item"><img src="Dunlop.svg" alt=""></div>
+            <div class="brand-item"><img src="DiMarzio.svg" alt=""></div>
           </div>
         </div>
-        
-        <p class="ig-bio">Reparaciones, restauraciones, calibraciones, electrónica y vida diaria desde el taller.</p>
+      </div>
+      <p class="brands-footnote">SELECCIÓN DE COMPONENTES · REFACCIONES · HERRAMIENTAS</p>
+    </section>
 
-        <!-- Galería de vistas previas -->
-        <div class="ig-gallery">
-          <img src="taller.jpeg" alt="Proceso 1">
-          <img src="taller.jpeg" alt="Proceso 2">
-          <img src="taller.jpeg" alt="Proceso 3">
-        </div>
+    <section class="gallery-section" id="galeria" aria-labelledby="gallery-title">
+      <div class="section-title-row">
+        <h2 id="gallery-title">GALERÍA</h2>
+        <span class="title-rule"></span>
+        <a href="https://www.instagram.com/squarelabguitar/" target="_blank" rel="noopener noreferrer" class="inline-link">Ver más trabajos <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <img src="assets/gallery/gallery-fretwork.webp" alt="Trabajo de precisión sobre los trastes de una guitarra" loading="lazy">
+          <figcaption>TRASTES Y DIAPASÓN</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="assets/gallery/gallery-finish-relic.webp" alt="Detalle de electrónica y cableado en una guitarra" loading="lazy">
+          <figcaption>ELECTRÓNICA Y CABLEADO</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="assets/gallery/gallery-pickups.webp" alt="Puente, pastillas y controles de una guitarra eléctrica" loading="lazy">
+          <figcaption>PUENTE Y PASTILLAS</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="assets/gallery/gallery-bridge-hardware.webp" alt="Herramientas y piezas de hardware de guitarra" loading="lazy">
+          <figcaption>HARDWARE Y COMPONENTES</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="taller.jpeg" alt="Fotografía del banco de trabajo real de Squarelab" loading="lazy">
+          <figcaption>EL BANCO DE TRABAJO</figcaption>
+        </figure>
+      </div>
+    </section>
 
-        <a href="https://www.instagram.com/squarelabguitar" target="_blank" rel="noopener noreferrer" class="btn-ig-gradient">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073z"/></svg>
-          Abrir perfil en Instagram
+    <section class="workshop-section" id="taller" aria-labelledby="workshop-title">
+      <div class="workshop-copy">
+        <p class="section-kicker">SQUARELAB / EL TALLER</p>
+        <h2 id="workshop-title">EL TALLER.</h2>
+        <p>Un espacio independiente enfocado en el mantenimiento, personalización y restauración de guitarras. Combinamos técnica, experiencia y atención al detalle para que cada instrumento esté listo para tocar.</p>
+        <a class="button button-light" href="https://www.instagram.com/squarelabguitar/" target="_blank" rel="noopener noreferrer">Conoce más <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="workshop-photo">
+        <img src="taller.jpeg" alt="Fotografía del banco de trabajo real de Squarelab" loading="lazy">
+        <figcaption>ESTACIÓN DE TRABAJO / SQUARELAB</figcaption>
+      </figure>
+      <div class="process-panel">
+        <p class="section-kicker">CLARO DESDE EL INICIO</p>
+        <h2>NUESTRO PROCESO</h2>
+        <ol class="process-list">
+          <li><span>01</span><div><strong>Evaluación</strong><p>Revisamos tu instrumento y definimos el trabajo.</p></div></li>
+          <li><span>02</span><div><strong>Servicio</strong><p>Realizamos el ajuste, reparación o modificación autorizada.</p></div></li>
+          <li><span>03</span><div><strong>Entrega</strong><p>Comprobamos el resultado y compartimos recomendaciones de cuidado.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contacto" aria-labelledby="contact-title">
+      <div class="contact-mark">
+        <img src="Logo.png" alt="Squarelab Guitar Service">
+      </div>
+      <div class="contact-copy">
+        <p class="section-kicker">¿QUÉ NECESITA TU INSTRUMENTO?</p>
+        <h2 id="contact-title">¿¿LISTO PARA<br>TU PRÓXIMO AJUSTE?</h2>
+        <p>Cuéntanos qué notas al tocar y revisamos contigo cuál es el siguiente paso.</p>
+        <a class="button button-cream" href="https://wa.me/525659231079?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20por%20un%20servicio%20para%20mi%20instrumento%20en%20Squarelab." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 3.6A11.7 11.7 0 0 0 2 17.7L.5 23.2l5.7-1.5a11.7 11.7 0 0 0 5.6 1.4h.1A11.7 11.7 0 0 0 20.4 3.6ZM12 21a9.7 9.7 0 0 1-5-1.4l-.4-.2-3.4.9.9-3.3-.2-.4A9.7 9.7 0 1 1 12 21Z"/></svg>
+          Agenda tu servicio
         </a>
       </div>
+    </section>
+  </main>
 
-      <p class="ig-note">Las publicaciones y procesos completos se abren directamente en Instagram.</p>
+  <footer class="site-footer">
+    <a href="#inicio" class="footer-brand" aria-label="Squarelab, volver al inicio"><img src="Logo.png" alt="Squarelab Guitar Service"></a>
+    <div class="footer-location">GUADALAJARA, MÉXICO<br><span>GUITAR SERVICE</span></div>
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/squarelabguitar/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      <a href="https://www.tiktok.com/@squarelab.gs" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+      <a href="https://www.youtube.com/@SquareSoundDevices" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      <a href="https://www.facebook.com/profile.php?id=61578491229554" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
     </div>
-
-  </div>
-</section>
-
-<!--Preguntas Frecuentes-->
-<section class="faq-section">
-  <h2 class="section-title">Preguntas Frecuentes</h2>
-  
-  <details class="faq-item">
-    <summary>¿Cuánto tiempo toma una calibración completa?</summary>
-    <p>El tiempo promedio de entrega es de 24 a 48 horas para permitir la estabilización adecuada del mástil tras el ajuste de alma y tensión.</p>
-  </details>
-
-  <details class="faq-item">
-    <summary>¿Puedo llevar mis propias cuerdas y refacciones?</summary>
-    <p>¡Claro! Puedes traer tu encordado preferido o los componentes (potenciómetros, pastillas, jacks) que desees instalar.</p>
-  </details>
-
-  <details class="faq-item">
-    <summary>¿Trabajas con puentes flotantes (Floyd Rose / Gotoh)?</summary>
-    <p>Sí, realizamos nivelación de puente, ajuste de muelles, octavación y calibración completa para sistemas flotantes.</p>
-  </details>
-</section>
-
-  <footer id="contacto">
-    <p><strong>Squarelab Guitar Service</strong> — Guadalajara, Jal.</p>
-    <p>Citas y consultas por WhatsApp / Correo electrónico.</p>
-    <p class="copyright">&copy; 2026 Squarelab Guitar Service. Todos los derechos reservados.</p>
+    <p class="footer-legal">© 2026 SQUARELAB · GUITAR & BASS SERVICE</p>
   </footer>
-
 </body>
 </html>
