@@ -114,7 +114,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .process-list p { margin: 0; color: #5a5248; font-size: 12px; line-height: 1.42; }
 
 .contact-band { position: relative; display: grid; grid-template-columns: minmax(180px, .9fr) minmax(360px, 1.5fr); gap: 45px; align-items: center; min-height: 238px; padding: 34px clamp(24px, 7vw, 105px); overflow: hidden; background: var(--ink); color: var(--cream); }
-.contact-band::before { content: ""; position: absolute; inset: 0; opacity: .23; background-image: linear-gradient(90deg, rgba(17,16,13,.9), rgba(17,16,13,.2)), url("assets/hero/squarelab-hero.webp"); background-size: cover; background-position: center 55%; }
+.contact-band::before { content: ""; position: absolute; inset: 0; opacity: .23; background-image: linear-gradient(90deg, rgba(17,16,13,.9), rgba(17,16,13,.2)), url("taller.jpeg"); background-size: cover; background-position: center 55%; }
 .contact-mark, .contact-copy { position: relative; z-index: 1; }
 .contact-mark { display: flex; justify-content: center; align-items: center; min-height: 140px; }
 .contact-mark img { width: min(235px, 100%); height: auto; }
